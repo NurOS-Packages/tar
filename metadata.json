@@ -1,0 +1,23 @@
+{
+    "name": "tar",
+    "version": "1.35",
+    "type": "binary",
+    "architecture": "x86_64",
+    "description": "GNU Tar, an archiving utility for .tar files.",
+    "maintainer": "NurOS Port Team",
+    "license": "GPL-3.0",
+    "tags": [
+        "archive",
+        "compression",
+        "tar",
+        "gnu"
+    ],
+    "homepage": "https://www.gnu.org/software/tar/",
+    "dependencies": [],
+    "conflicts": [],
+    "provides": [
+        "tar"
+    ],
+    "replaces": [],
+    "conf": []
+}
